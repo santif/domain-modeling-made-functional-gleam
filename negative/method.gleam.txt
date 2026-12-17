@@ -1,0 +1,7 @@
+// 04-025. A payment amount cannot serve as a payment method.
+import payment
+
+pub fn invalid_payment() {
+  let amount = payment.PaymentAmount(250)
+  payment.Payment(amount, payment.Usd, amount)
+}

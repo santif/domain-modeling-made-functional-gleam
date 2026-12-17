@@ -1,0 +1,6 @@
+// 06-006. Even a valid quantity must go through the public constructor.
+import order
+
+pub fn bypass_validation() {
+  order.UnitQuantity(1)
+}
